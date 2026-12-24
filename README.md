@@ -1,3 +1,13 @@
+![Python](https://img.shields.io/badge/Python-3.10+-blue)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.x-orange)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange)
+
+📄 **[Full Project Report](reports/report.md)**
+
+## 📊 Quick Look
+![Confusion Matrix](reports/fig2_confusion_matrix.png)
+![Feature Importance](reports/fig4_feature_importance.png)
+
 # Train Failure Prediction (Predictive Maintenance)
 
 Predict whether a train component will fail within 21 days, using daily temperature,
