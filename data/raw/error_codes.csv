@@ -1,0 +1,6 @@
+code,description,severity,related_component
+E-101,Overspeed,medium,motor
+E-204,Bearing temperature high,high,bearing
+E-305,Brake pressure low,high,brake
+E-410,Door sensor fault,low,door
+E-502,Coupler vibration anomaly,high,coupler
